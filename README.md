@@ -23,12 +23,12 @@ docs/                 开发记录
 ffmpeg/bin/           本地放 FFmpeg 运行库（不入库，见下）
 ```
 
-成品不放在仓库里：编译好的 `MovieShare.exe` 与完整压缩包作为 [Releases](https://github.com/kommend2020/MovieShare/releases/latest) 附件发布，仓库只保留源码与文档。
+成品不放在仓库里：编译好的程序作为 [Releases](https://github.com/kommend2020/MovieShare/releases/latest) 附件发布，仓库只保留源码与文档。推荐下载 **`MovieShare-1.0-full.zip`**（已内置 FFmpeg，解压即用）；只处理 MP4 也可以只下 `MovieShare.exe`。
 
 ## 快速开始
 
-1. 从 [Releases](https://github.com/kommend2020/MovieShare/releases/latest) 下载 `MovieShare.exe`（或 `MovieShare-*.zip` 解压），放到任意目录，例如 `D:\Useful_Tool\MovieShare\`。
-2. 在同级目录建 `ffmpeg\bin\`，放入 FFmpeg 运行时文件（不入库，原因见「关于 FFmpeg」）：
+1. 从 [Releases](https://github.com/kommend2020/MovieShare/releases/latest) 下载 `MovieShare-1.0-full.zip` 解压到任意目录，例如 `D:\Useful_Tool\MovieShare\`。压缩包内已含 `MovieShare.exe` 和 `ffmpeg\bin\` 全部运行库，开箱即用；只分享 MP4 也可以只下载 `MovieShare.exe`。
+2. 如果单独下载 exe，需自备 FFmpeg 运行库：在同级目录建 `ffmpeg\bin\`，放入以下 9 个文件（原因见「关于 FFmpeg」）；只处理 MP4 可跳过：
    `ffmpeg.exe`、`ffprobe.exe`、`avcodec-63.dll`、`avdevice-63.dll`、`avfilter-12.dll`、`avformat-63.dll`、`avutil-61.dll`、`swresample-7.dll`、`swscale-10.dll`
 3. 双击 `MovieShare.exe`。
 4. 点「选择影片」选一个 `.mp4` 或 `.mkv`。
@@ -96,7 +96,7 @@ ffmpeg/bin/           本地放 FFmpeg 运行库（不入库，见下）
 
 ## 关于 FFmpeg
 
-`ffmpeg\bin\` 下的 9 个运行时文件约 235MB，超过 GitHub 单文件 100MB 上限，因此不提交到仓库。你可以：
+`ffmpeg\bin\` 下的 9 个运行时文件约 235MB，超过 GitHub 单文件 100MB 上限，因此不提交到仓库；Release 的 `MovieShare-1.0-full.zip` 已内置。如果单独下载 exe，你可以：
 
 - 从 [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) 或 [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds/releases) 下载 Windows 共享版（shared build），把 `bin\` 下上述 9 个文件复制到 `ffmpeg\bin\`；
 - 或从本机已有 FFmpeg 安装目录（例如 Filee 的 `engines\ffmpeg\bin`）复制对应文件。
