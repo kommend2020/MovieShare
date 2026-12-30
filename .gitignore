@@ -1,0 +1,9 @@
+# FFmpeg runtime (235MB, exceeds GitHub 100MB file limit) - see README
+ffmpeg/
+# conversion caches / temp
+*.part.mp4
+*.vrchat.mp4
+*.vrchat.s*.mp4
+convert_speed.txt
+# WorkBuddy workspace data (docs/ holds the sanitized copy)
+.workbuddy/
