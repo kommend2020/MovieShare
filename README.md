@@ -17,16 +17,17 @@ Windows 小工具：把本机电影变成一条 HTTP 直链，供浏览器、播
 ## 目录结构
 
 ```
-MovieShare.exe        成品，双击运行
-app.ico               应用图标
 src/MovieShare.cs     全部源码（C# WinForms，单文件）
+app.ico               应用图标（编译时嵌入）
 docs/                 开发记录
 ffmpeg/bin/           本地放 FFmpeg 运行库（不入库，见下）
 ```
 
+成品不放在仓库里：编译好的 `MovieShare.exe` 与完整压缩包作为 [Releases](https://github.com/kommend2020/MovieShare/releases/latest) 附件发布，仓库只保留源码与文档。
+
 ## 快速开始
 
-1. 把 `MovieShare.exe` 放到任意目录，例如 `D:\Useful_Tool\MovieShare\`。
+1. 从 [Releases](https://github.com/kommend2020/MovieShare/releases/latest) 下载 `MovieShare.exe`（或 `MovieShare-*.zip` 解压），放到任意目录，例如 `D:\Useful_Tool\MovieShare\`。
 2. 在同级目录建 `ffmpeg\bin\`，放入 FFmpeg 运行时文件（不入库，原因见「关于 FFmpeg」）：
    `ffmpeg.exe`、`ffprobe.exe`、`avcodec-63.dll`、`avdevice-63.dll`、`avfilter-12.dll`、`avformat-63.dll`、`avutil-61.dll`、`swresample-7.dll`、`swscale-10.dll`
 3. 双击 `MovieShare.exe`。

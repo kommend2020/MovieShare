@@ -1,5 +1,7 @@
 # FFmpeg runtime (235MB, exceeds GitHub 100MB file limit) - see README
 ffmpeg/
+# build output goes to Releases, not the source tree
+MovieShare.exe
 # conversion caches / temp
 *.part.mp4
 *.vrchat.mp4
